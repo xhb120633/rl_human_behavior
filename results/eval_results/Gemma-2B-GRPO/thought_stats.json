@@ -1,0 +1,162 @@
+{
+  "checkpoint_1000": {
+    "total_samples": 2600,
+    "total_thoughts": 2852
+  },
+  "checkpoint_1200": {
+    "total_samples": 2600,
+    "total_thoughts": 3356
+  },
+  "checkpoint_1400": {
+    "total_samples": 2600,
+    "total_thoughts": 3190
+  },
+  "checkpoint_1600": {
+    "total_samples": 1300,
+    "total_thoughts": 1637
+  },
+  "checkpoint_1800": {
+    "total_samples": 1300,
+    "total_thoughts": 1691
+  },
+  "checkpoint_200": {
+    "total_samples": 2600,
+    "total_thoughts": 3294
+  },
+  "checkpoint_2000": {
+    "total_samples": 1300,
+    "total_thoughts": 1717
+  },
+  "checkpoint_2200": {
+    "total_samples": 1300,
+    "total_thoughts": 1727
+  },
+  "checkpoint_2400": {
+    "total_samples": 1300,
+    "total_thoughts": 1754
+  },
+  "checkpoint_2600": {
+    "total_samples": 1300,
+    "total_thoughts": 1806
+  },
+  "checkpoint_2800": {
+    "total_samples": 1300,
+    "total_thoughts": 2009
+  },
+  "checkpoint_3000": {
+    "total_samples": 1300,
+    "total_thoughts": 1804
+  },
+  "checkpoint_3200": {
+    "total_samples": 1300,
+    "total_thoughts": 1873
+  },
+  "checkpoint_3400": {
+    "total_samples": 1300,
+    "total_thoughts": 1821
+  },
+  "checkpoint_3600": {
+    "total_samples": 1300,
+    "total_thoughts": 1874
+  },
+  "checkpoint_3800": {
+    "total_samples": 1300,
+    "total_thoughts": 1910
+  },
+  "checkpoint_400": {
+    "total_samples": 2600,
+    "total_thoughts": 3224
+  },
+  "checkpoint_4000": {
+    "total_samples": 1300,
+    "total_thoughts": 1972
+  },
+  "checkpoint_4200": {
+    "total_samples": 1300,
+    "total_thoughts": 2034
+  },
+  "checkpoint_4400": {
+    "total_samples": 1300,
+    "total_thoughts": 1978
+  },
+  "checkpoint_4600": {
+    "total_samples": 1300,
+    "total_thoughts": 2112
+  },
+  "checkpoint_4800": {
+    "total_samples": 1300,
+    "total_thoughts": 2113
+  },
+  "checkpoint_5000": {
+    "total_samples": 1300,
+    "total_thoughts": 1999
+  },
+  "checkpoint_5200": {
+    "total_samples": 1300,
+    "total_thoughts": 2098
+  },
+  "checkpoint_5400": {
+    "total_samples": 1300,
+    "total_thoughts": 2011
+  },
+  "checkpoint_5600": {
+    "total_samples": 1300,
+    "total_thoughts": 2225
+  },
+  "checkpoint_5800": {
+    "total_samples": 1300,
+    "total_thoughts": 2127
+  },
+  "checkpoint_600": {
+    "total_samples": 2600,
+    "total_thoughts": 3302
+  },
+  "checkpoint_6000": {
+    "total_samples": 1300,
+    "total_thoughts": 2135
+  },
+  "checkpoint_6200": {
+    "total_samples": 1300,
+    "total_thoughts": 2191
+  },
+  "checkpoint_6400": {
+    "total_samples": 1300,
+    "total_thoughts": 2120
+  },
+  "checkpoint_6600": {
+    "total_samples": 1300,
+    "total_thoughts": 2150
+  },
+  "checkpoint_6800": {
+    "total_samples": 1300,
+    "total_thoughts": 2193
+  },
+  "checkpoint_7000": {
+    "total_samples": 1300,
+    "total_thoughts": 2149
+  },
+  "checkpoint_7200": {
+    "total_samples": 1300,
+    "total_thoughts": 2232
+  },
+  "checkpoint_7400": {
+    "total_samples": 1300,
+    "total_thoughts": 2165
+  },
+  "checkpoint_7600": {
+    "total_samples": 1300,
+    "total_thoughts": 2188
+  },
+  "checkpoint_7800": {
+    "total_samples": 1300,
+    "total_thoughts": 2192
+  },
+  "checkpoint_7860": {
+    "total_samples": 1300,
+    "total_thoughts": 2075
+  },
+  "checkpoint_800": {
+    "total_samples": 2600,
+    "total_thoughts": 3066
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "avg_reward": 0.3338664052130486,
+  "total_samples": 1463,
+  "dataset": "xhb120633/choice_13k",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "timestamp": "20251121214825",
+  "config": {
+    "model": {
+      "name_or_path": "Qwen/Qwen2.5-7B-Instruct",
+      "tokenizer_name_or_path": "Qwen/Qwen2.5-7B-Instruct",
+      "torch_dtype": "bfloat16",
+      "trust_remote_code": true,
+      "model_revision": "main"
+    },
+    "inference": {
+      "batch_size": 7,
+      "num_samples_per_question": 1,
+      "max_new_tokens": 2048,
+      "temperature": 0.7,
+      "save_results": true,
+      "output_dir": "./results/eval_results/sft_finetuned",
+      "checkpoint_model_dir": "./sft_finetuned/checkpoint-200",
+      "use_vllm_lora": true
+    },
+    "vllm": {
+      "enabled": true,
+      "tensor_parallel_size": 1,
+      "gpu_memory_utilization": 0.5,
+      "max_num_batched_tokens": 65536,
+      "max_num_seqs": 128,
+      "enforce_eager": true,
+      "max_model_len": 4096,
+      "quantization": null,
+      "dtype": "bfloat16"
+    },
+    "dataset": {
+      "id_or_path": "xhb120633/choice_13k",
+      "split": "test"
+    },
+    "logging": {
+      "log_level": "INFO",
+      "log_sample_rate": 1
+    }
+  }
+}

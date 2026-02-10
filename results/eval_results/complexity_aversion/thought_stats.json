@@ -1,0 +1,122 @@
+{
+  "checkpoint_4400": {
+    "total_samples": 1463,
+    "total_thoughts": 7293
+  },
+  "checkpoint_4200": {
+    "total_samples": 1463,
+    "total_thoughts": 7474
+  },
+  "checkpoint_5000": {
+    "total_samples": 1463,
+    "total_thoughts": 5596
+  },
+  "checkpoint_800": {
+    "total_samples": 1463,
+    "total_thoughts": 7783
+  },
+  "checkpoint_3800": {
+    "total_samples": 1463,
+    "total_thoughts": 7750
+  },
+  "checkpoint_200": {
+    "total_samples": 1463,
+    "total_thoughts": 7251
+  },
+  "checkpoint_5400": {
+    "total_samples": 1463,
+    "total_thoughts": 7135
+  },
+  "checkpoint_2800": {
+    "total_samples": 1463,
+    "total_thoughts": 8137
+  },
+  "checkpoint_400": {
+    "total_samples": 1463,
+    "total_thoughts": 7441
+  },
+  "checkpoint_3200": {
+    "total_samples": 1463,
+    "total_thoughts": 8161
+  },
+  "checkpoint_4800": {
+    "total_samples": 1463,
+    "total_thoughts": 6397
+  },
+  "checkpoint_2200": {
+    "total_samples": 1463,
+    "total_thoughts": 8162
+  },
+  "checkpoint_2400": {
+    "total_samples": 1463,
+    "total_thoughts": 8194
+  },
+  "checkpoint_3000": {
+    "total_samples": 1463,
+    "total_thoughts": 8271
+  },
+  "checkpoint_5800": {
+    "total_samples": 1463,
+    "total_thoughts": 7947
+  },
+  "checkpoint_0": {
+    "total_samples": 1463,
+    "total_thoughts": 5580
+  },
+  "checkpoint_1600": {
+    "total_samples": 1463,
+    "total_thoughts": 8378
+  },
+  "checkpoint_5600": {
+    "total_samples": 1463,
+    "total_thoughts": 7290
+  },
+  "checkpoint_2600": {
+    "total_samples": 1463,
+    "total_thoughts": 8243
+  },
+  "checkpoint_4600": {
+    "total_samples": 1463,
+    "total_thoughts": 7142
+  },
+  "checkpoint_1000": {
+    "total_samples": 1463,
+    "total_thoughts": 7799
+  },
+  "checkpoint_3400": {
+    "total_samples": 1463,
+    "total_thoughts": 8388
+  },
+  "checkpoint_3600": {
+    "total_samples": 1463,
+    "total_thoughts": 7924
+  },
+  "checkpoint_1800": {
+    "total_samples": 1463,
+    "total_thoughts": 8362
+  },
+  "checkpoint_1200": {
+    "total_samples": 1463,
+    "total_thoughts": 8060
+  },
+  "checkpoint_4000": {
+    "total_samples": 1463,
+    "total_thoughts": 7117
+  },
+  "checkpoint_1400": {
+    "total_samples": 1463,
+    "total_thoughts": 8315
+  },
+  "checkpoint_5200": {
+    "total_samples": 1463,
+    "total_thoughts": 5979
+  },
+  "checkpoint_600": {
+    "total_samples": 1463,
+    "total_thoughts": 7764
+  },
+  "checkpoint_2000": {
+    "total_samples": 1463,
+    "total_thoughts": 8280
+  }
+}

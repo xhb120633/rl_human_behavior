@@ -1,0 +1,45 @@
+model:
+  name_or_path: "Qwen/Qwen2.5-7B-Instruct"  # Base model to use for ablation study
+  tokenizer_name_or_path: "Qwen/Qwen2.5-7B-Instruct"  # Explicit tokenizer path
+  torch_dtype: "bfloat16"
+  trust_remote_code: true
+  model_revision: "main"
+
+inference:
+  analysis_mode: "random"  # Options: random, base_model_with_injected_CoT, GRPO_model_with_injected_CoT
+  max_thought_dropout: 7   # Maximum number of thoughts to drop
+  thought_atoms_path: "./results/eval_results/GRPO/thought_atoms.jsonl"
+  checkpoint_model_dir: "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora"  # Directory containing checkpoint-1000, checkpoint-1200, etc.
+  batch_size: 7  # Set to match max_thought_dropout for optimal grouping
+  num_samples_per_question: 1
+  max_new_tokens: 2048
+  temperature: 0.7
+  top_p: 0.95
+  top_k: 50
+  save_results: true
+  output_dir: "./results/eval_results/complexity_aversion"  # Changed to ablation-specific directory
+  checkpoint_results_dir: "./results/eval_results/GRPO"  # Added to specify where to find checkpoint results
+
+vllm:
+  enabled: true
+  tensor_parallel_size: 1  # Keep at 1 for single GPU
+  gpu_memory_utilization: 0.5  # Increased memory utilization
+  max_num_batched_tokens: 65536  # Keep high for throughput
+  max_num_seqs: 128  # Keep high enough to handle batches
+  enforce_eager: true  # Keep true for pure inference
+  max_model_len: 4096  # Explicit max length
+  quantization: null
+  dtype: "bfloat16"  # Explicitly set dtype
+
+dataset:
+  id_or_path: "xhb120633/c13k_curriculum_complexity_aversion"
+  split: "test"
+
+logging:
+  log_level: "INFO"
+  log_sample_rate: 1
+
+evaluation:
+  evaluate_type: "checkpoint"
+  checkpoint_dir: "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora"
+  max_checkpoints: 0

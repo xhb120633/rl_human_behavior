@@ -1,0 +1,77 @@
+# Model arguments
+model_name_or_path: Qwen/Qwen2.5-7B-Instruct
+model_revision: main
+torch_dtype: bfloat16
+attn_implementation: flash_attention_2
+bf16: true
+tf32: true
+output_dir: runs/qwen-2.5-7b-r1-c13k-lora
+use_peft: true
+use_flash_attn: true
+use_cache: false
+
+# Dataset arguments
+dataset_id_or_path: xhb120633/choice_13k
+split: "train"
+
+# Lora Arguments
+lora_r: 32
+lora_alpha: 32  # Usually set to 2 * lora_r
+lora_dropout: 0.05
+lora_target_modules:
+  - "q_proj"
+  - "v_proj"
+  - "k_proj"
+  - "o_proj"
+  - "gate_proj"
+  - "down_proj"
+  - "up_proj"
+task_type: CAUSAL_LM
+lora_bias: "none"  # Options: "none", "all", "lora_only"
+
+
+# Training arguments
+num_train_epochs: 3
+adam_beta1: 0.9
+adam_beta2: 0.99
+temperature: 1.0
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 10
+gradient_checkpointing: false
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+learning_rate: 3.0e-6
+lr_scheduler_type: constant_with_warmup
+max_grad_norm: 0.8
+warmup_ratio: 0.03
+top_p: 1.0
+top_k: 80
+repetition_penalty: 1.0
+weight_decay: 0.1
+# GRPO specific parameters
+beta: 1e-4
+max_prompt_length: 250
+max_completion_length: 1024
+num_iterations: 3
+num_generations: 12
+use_vllm: true
+vllm_gpu_memory_utilization: 0.8
+scale_rewards: false
+seed: 3000
+epsilon: 0.2
+epsilon_high: 0.28
+
+# Logging arguments
+logging_strategy: steps
+logging_steps: 1
+report_to:
+- "tensorboard"
+
+save_strategy: "steps"
+save_steps: 200
+seed: 3000
+
+# Hugging Face Hub 
+push_to_hub: true
+hub_strategy: every_save

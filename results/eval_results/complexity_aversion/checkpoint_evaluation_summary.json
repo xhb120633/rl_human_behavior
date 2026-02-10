@@ -1,0 +1,187 @@
+{
+  "evaluation_type": "checkpoint",
+  "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora",
+  "num_checkpoints_evaluated": 30,
+  "checkpoints": [
+    {
+      "step": 0,
+      "reward": 0.6549698528099097,
+      "checkpoint_dir": "Qwen/Qwen2.5-7B-Instruct",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_0/20251119001125"
+    },
+    {
+      "step": 200,
+      "reward": 0.6671430839988619,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-200",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_200/20251119003158"
+    },
+    {
+      "step": 400,
+      "reward": 0.674238293983683,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-400",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_400/20251119005911"
+    },
+    {
+      "step": 600,
+      "reward": 0.6745814580725745,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-600",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_600/20251119012513"
+    },
+    {
+      "step": 800,
+      "reward": 0.6793580098416087,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-800",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_800/20251119015117"
+    },
+    {
+      "step": 1000,
+      "reward": 0.6835714458322143,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-1000",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_1000/20251119021640"
+    },
+    {
+      "step": 1200,
+      "reward": 0.689901744226765,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-1200",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_1200/20251119024211"
+    },
+    {
+      "step": 1400,
+      "reward": 0.6918700849920991,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-1400",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_1400/20251119030747"
+    },
+    {
+      "step": 1600,
+      "reward": 0.6945397683504355,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-1600",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_1600/20251119033131"
+    },
+    {
+      "step": 1800,
+      "reward": 0.697589031117743,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-1800",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_1800/20251119035709"
+    },
+    {
+      "step": 2000,
+      "reward": 0.6990044202398996,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-2000",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_2000/20251119042117"
+    },
+    {
+      "step": 2200,
+      "reward": 0.7010230811187791,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-2200",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_2200/20251119044439"
+    },
+    {
+      "step": 2400,
+      "reward": 0.7033609283934005,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-2400",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_2400/20251119050822"
+    },
+    {
+      "step": 2600,
+      "reward": 0.7037690916587059,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-2600",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_2600/20251119053116"
+    },
+    {
+      "step": 2800,
+      "reward": 0.7042958414335768,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-2800",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_2800/20251119055446"
+    },
+    {
+      "step": 3000,
+      "reward": 0.706691983303404,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-3000",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_3000/20251119062038"
+    },
+    {
+      "step": 3200,
+      "reward": 0.7083516519555549,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-3200",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_3200/20251119064310"
+    },
+    {
+      "step": 3400,
+      "reward": 0.7098171663909938,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-3400",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_3400/20251119070529"
+    },
+    {
+      "step": 3600,
+      "reward": 0.7131432847171126,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-3600",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_3600/20251119072806"
+    },
+    {
+      "step": 3800,
+      "reward": 0.7129032907929076,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-3800",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_3800/20251119075012"
+    },
+    {
+      "step": 4000,
+      "reward": 0.7154482896536967,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-4000",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_4000/20251119081443"
+    },
+    {
+      "step": 4200,
+      "reward": 0.7175422746161024,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-4200",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_4200/20251119083942"
+    },
+    {
+      "step": 4400,
+      "reward": 0.7157492693757284,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-4400",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_4400/20251119090351"
+    },
+    {
+      "step": 4600,
+      "reward": 0.7171926557341863,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-4600",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_4600/20251119092757"
+    },
+    {
+      "step": 4800,
+      "reward": 0.719932226769212,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-4800",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_4800/20251119095105"
+    },
+    {
+      "step": 5000,
+      "reward": 0.7209399734085374,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-5000",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_5000/20251119101325"
+    },
+    {
+      "step": 5200,
+      "reward": 0.7222559337639715,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-5200",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_5200/20251119103542"
+    },
+    {
+      "step": 5400,
+      "reward": 0.7219325685327106,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-5400",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_5400/20251119110320"
+    },
+    {
+      "step": 5600,
+      "reward": 0.7274646943016775,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-5600",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_5600/20251119113339"
+    },
+    {
+      "step": 5800,
+      "reward": 0.7251892329209536,
+      "checkpoint_dir": "./runs/qwen-2.5-7b-r1-c13k-complexity-aversion-lora/checkpoint-5800",
+      "output_dir": "./results/eval_results/complexity_aversion/checkpoint_5800/20251119121444"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "evaluation_type": "checkpoint",
+  "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated",
+  "num_checkpoints_evaluated": 18,
+  "checkpoints": [
+    {
+      "step": 200,
+      "reward": 0.9703950537834048,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-200",
+      "output_dir": "./results/eval_results/checkpoint_200/20250327172147"
+    },
+    {
+      "step": 400,
+      "reward": 0.9795019766527026,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-400",
+      "output_dir": "./results/eval_results/checkpoint_400/20250327192211"
+    },
+    {
+      "step": 600,
+      "reward": 0.9833270197179292,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-600",
+      "output_dir": "./results/eval_results/checkpoint_600/20250327195413"
+    },
+    {
+      "step": 800,
+      "reward": 0.9849271497321443,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-800",
+      "output_dir": "./results/eval_results/checkpoint_800/20250327202840"
+    },
+    {
+      "step": 1000,
+      "reward": 0.9860906582015537,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-1000",
+      "output_dir": "./results/eval_results/checkpoint_1000/20250327210142"
+    },
+    {
+      "step": 1200,
+      "reward": 0.9866909309793294,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-1200",
+      "output_dir": "./results/eval_results/checkpoint_1200/20250327213551"
+    },
+    {
+      "step": 1400,
+      "reward": 0.9875593017796485,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-1400",
+      "output_dir": "./results/eval_results/checkpoint_1400/20250327221034"
+    },
+    {
+      "step": 1600,
+      "reward": 0.9874673522442764,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-1600",
+      "output_dir": "./results/eval_results/checkpoint_1600/20250327224527"
+    },
+    {
+      "step": 1800,
+      "reward": 0.9876708437407202,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-1800",
+      "output_dir": "./results/eval_results/checkpoint_1800/20250327232029"
+    },
+    {
+      "step": 2000,
+      "reward": 0.9885439281279462,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-2000",
+      "output_dir": "./results/eval_results/checkpoint_2000/20250327235542"
+    },
+    {
+      "step": 2200,
+      "reward": 0.9881169174663286,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-2200",
+      "output_dir": "./results/eval_results/checkpoint_2200/20250328003015"
+    },
+    {
+      "step": 2400,
+      "reward": 0.9891747250418949,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-2400",
+      "output_dir": "./results/eval_results/checkpoint_2400/20250328010422"
+    },
+    {
+      "step": 2600,
+      "reward": 0.989356389264197,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-2600",
+      "output_dir": "./results/eval_results/checkpoint_2600/20250328013747"
+    },
+    {
+      "step": 2800,
+      "reward": 0.9897227660864624,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-2800",
+      "output_dir": "./results/eval_results/checkpoint_2800/20250328021129"
+    },
+    {
+      "step": 3000,
+      "reward": 0.9898377270649584,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-3000",
+      "output_dir": "./results/eval_results/checkpoint_3000/20250328024556"
+    },
+    {
+      "step": 3200,
+      "reward": 0.9900098890065404,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-3200",
+      "output_dir": "./results/eval_results/checkpoint_3200/20250328032050"
+    },
+    {
+      "step": 3400,
+      "reward": 0.9899623558002008,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-3400",
+      "output_dir": "./results/eval_results/checkpoint_3400/20250328035527"
+    },
+    {
+      "step": 3600,
+      "reward": 0.9901122865137262,
+      "checkpoint_dir": "runs/qwen-2.5-7b-r1-c13k-repeated/checkpoint-3600",
+      "output_dir": "./results/eval_results/checkpoint_3600/20250328043004"
+    }
+  ]
+}

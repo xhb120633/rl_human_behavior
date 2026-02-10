@@ -1,0 +1,313 @@
+{
+  "evaluation_type": "checkpoint",
+  "checkpoint_dir": "./sft_finetuned",
+  "num_checkpoints_evaluated": 51,
+  "checkpoints": [
+    {
+      "step": 0,
+      "reward": 0.6148832427621107,
+      "checkpoint_dir": "Qwen/Qwen2.5-7B-Instruct",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_0/20251121210147"
+    },
+    {
+      "step": 200,
+      "reward": 0.3338664052130486,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_200/20251121212127"
+    },
+    {
+      "step": 400,
+      "reward": 0.2976818784099319,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_400/20251121214830"
+    },
+    {
+      "step": 600,
+      "reward": 0.2539161040910533,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_600/20251121221611"
+    },
+    {
+      "step": 800,
+      "reward": 0.30770750778877354,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_800/20251121224038"
+    },
+    {
+      "step": 1000,
+      "reward": 0.2681516038018133,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-1000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_1000/20251121230444"
+    },
+    {
+      "step": 1200,
+      "reward": 0.28974633930687926,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-1200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_1200/20251121232832"
+    },
+    {
+      "step": 1400,
+      "reward": 0.26365992204011435,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-1400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_1400/20251121235035"
+    },
+    {
+      "step": 1600,
+      "reward": 0.2770131220199641,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-1600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_1600/20251122001019"
+    },
+    {
+      "step": 1800,
+      "reward": 0.2654444616481585,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-1800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_1800/20251122003124"
+    },
+    {
+      "step": 2000,
+      "reward": 0.27228902699423485,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-2000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_2000/20251122005448"
+    },
+    {
+      "step": 2200,
+      "reward": 0.2438408014467752,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-2200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_2200/20251122011732"
+    },
+    {
+      "step": 2400,
+      "reward": 0.18044940414318478,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-2400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_2400/20251122014102"
+    },
+    {
+      "step": 2600,
+      "reward": 0.14140048531446237,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-2600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_2600/20251122020405"
+    },
+    {
+      "step": 2800,
+      "reward": 0.1955075456219046,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-2800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_2800/20251122022704"
+    },
+    {
+      "step": 3000,
+      "reward": 0.21639872322423326,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-3000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_3000/20251122024951"
+    },
+    {
+      "step": 3200,
+      "reward": 0.19172281047244902,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-3200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_3200/20251122031259"
+    },
+    {
+      "step": 3400,
+      "reward": 0.16930395982431262,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-3400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_3400/20251122033506"
+    },
+    {
+      "step": 3600,
+      "reward": 0.19067719498007343,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-3600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_3600/20251122035640"
+    },
+    {
+      "step": 3800,
+      "reward": 0.16021145938708523,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-3800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_3800/20251122041804"
+    },
+    {
+      "step": 4000,
+      "reward": 0.12416033998636188,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-4000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_4000/20251122043935"
+    },
+    {
+      "step": 4200,
+      "reward": 0.23170988545596632,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-4200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_4200/20251122050718"
+    },
+    {
+      "step": 4400,
+      "reward": 0.14733148587384692,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-4400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_4400/20251122053114"
+    },
+    {
+      "step": 4600,
+      "reward": 0.1751030652373056,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-4600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_4600/20251122055127"
+    },
+    {
+      "step": 4800,
+      "reward": 0.20051659506560549,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-4800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_4800/20251122061252"
+    },
+    {
+      "step": 5000,
+      "reward": 0.15988330149768112,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-5000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_5000/20251122063455"
+    },
+    {
+      "step": 5200,
+      "reward": 0.2008992816762982,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-5200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_5200/20251122065458"
+    },
+    {
+      "step": 5400,
+      "reward": 0.22698355046686222,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-5400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_5400/20251122071546"
+    },
+    {
+      "step": 5600,
+      "reward": 0.22522375034913256,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-5600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_5600/20251122073708"
+    },
+    {
+      "step": 5800,
+      "reward": 0.2293811180205177,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-5800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_5800/20251122075848"
+    },
+    {
+      "step": 6000,
+      "reward": 0.21031829206953062,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-6000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_6000/20251122082131"
+    },
+    {
+      "step": 6200,
+      "reward": 0.15470043403188824,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-6200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_6200/20251122084328"
+    },
+    {
+      "step": 6400,
+      "reward": 0.15990297576319323,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-6400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_6400/20251122090507"
+    },
+    {
+      "step": 6600,
+      "reward": 0.17076227474188718,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-6600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_6600/20251122092748"
+    },
+    {
+      "step": 6800,
+      "reward": 0.24756932357118783,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-6800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_6800/20251122095056"
+    },
+    {
+      "step": 7000,
+      "reward": 0.17974891190547457,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-7000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_7000/20251122101235"
+    },
+    {
+      "step": 7200,
+      "reward": 0.2084660954258676,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-7200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_7200/20251122103520"
+    },
+    {
+      "step": 7400,
+      "reward": 0.18952083813229817,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-7400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_7400/20251122110214"
+    },
+    {
+      "step": 7600,
+      "reward": 0.18958787998005497,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-7600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_7600/20251122112446"
+    },
+    {
+      "step": 7800,
+      "reward": 0.1858410150400054,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-7800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_7800/20251122114707"
+    },
+    {
+      "step": 8000,
+      "reward": 0.22819300180478547,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-8000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_8000/20251122120703"
+    },
+    {
+      "step": 8200,
+      "reward": 0.19570336073075584,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-8200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_8200/20251122122624"
+    },
+    {
+      "step": 8400,
+      "reward": 0.19658872466189975,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-8400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_8400/20251122124512"
+    },
+    {
+      "step": 8600,
+      "reward": 0.21763433984874697,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-8600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_8600/20251122130550"
+    },
+    {
+      "step": 8800,
+      "reward": 0.23025121301176338,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-8800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_8800/20251122132557"
+    },
+    {
+      "step": 9000,
+      "reward": 0.22409684336908256,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-9000",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_9000/20251122134639"
+    },
+    {
+      "step": 9200,
+      "reward": 0.22855006569683564,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-9200",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_9200/20251122141025"
+    },
+    {
+      "step": 9400,
+      "reward": 0.18748511037966265,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-9400",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_9400/20251122143255"
+    },
+    {
+      "step": 9600,
+      "reward": 0.21707838629017256,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-9600",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_9600/20251122145305"
+    },
+    {
+      "step": 9800,
+      "reward": 0.21829824002258277,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-9800",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_9800/20251122151520"
+    },
+    {
+      "step": 9828,
+      "reward": 0.18939561345288175,
+      "checkpoint_dir": "./sft_finetuned/checkpoint-9828",
+      "output_dir": "./results/eval_results/sft_finetuned/checkpoint_9828/20251122153841"
+    }
+  ]
+}

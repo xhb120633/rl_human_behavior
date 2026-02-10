@@ -1,0 +1,95 @@
+{
+  "preference_analysis": {
+    "n_participants": 20,
+    "mean_preference_rate": 0.615,
+    "sem_preference_rate": 0.05245298646858618,
+    "t_test": {
+      "statistic": 2.1924395109299044,
+      "p_value": 0.020500473383124416,
+      "cohens_d": 0.49024437829956596,
+      "df": 19
+    }
+  },
+  "weighted_confidence_analysis": {
+    "n_participants": 20,
+    "grpo_weighted_confidence": {
+      "mean": 0.6333396197465682,
+      "sem": 0.051631655485953935
+    },
+    "base_weighted_confidence": {
+      "mean": 0.36666038025343173,
+      "sem": 0.05163165548595393
+    },
+    "overall_weighted_confidence": {
+      "mean": 0.2666792394931366,
+      "sem": 0.10326331097190786
+    },
+    "t_test": {
+      "statistic": 3.6522303395553064,
+      "p_value": 0.0007805034068819785,
+      "cohens_d": 1.1549366412564919,
+      "df": 38
+    },
+    "paired_t_test": {
+      "statistic": 2.582516839554806,
+      "p_value": 0.01825295902212317,
+      "cohens_d": 0.5774683206282464,
+      "df": 19
+    }
+  },
+  "trial_level_weighted_confidence": {
+    "grpo": {
+      "mean": 0.051386261771430394,
+      "sem": 0.08579824810227175,
+      "n": 123
+    },
+    "base": {
+      "mean": -0.0820845480244923,
+      "sem": 0.09307180663716964,
+      "n": 77
+    },
+    "t_test": {
+      "statistic": 1.054398756438983,
+      "p_value": 0.2931186406891685,
+      "cohens_d": 0.15052663271542546,
+      "df": 198
+    }
+  },
+  "demographics": {
+    "total_participants": 20,
+    "career_stage": {
+      "Graduate student": 12,
+      "Principal Investigator (PI)": 3,
+      "Postdoctoral researcher": 3,
+      "Research Assistant": 1,
+      "Undergraduate student": 1
+    },
+    "field_of_study": {
+      "Psychology": 5,
+      "Computer Science": 4,
+      "psychology": 1,
+      "economics": 1,
+      "Economics": 1,
+      "Psychology ": 1,
+      "computer science": 1,
+      "Psy": 1,
+      "Neuroscience": 1,
+      "Psychology and Neuroscience": 1,
+      "Business": 1,
+      "Imaging Neuroscience": 1,
+      "1": 1
+    },
+    "experience": null,
+    "risky_knowledge": {
+      "mean": 3.45,
+      "distribution": {
+        "Level 0 (None)": 0,
+        "Level 1 (Beginner)": 1,
+        "Level 2 (Basic)": 4,
+        "Level 3 (Intermediate)": 5,
+        "Level 4 (Advanced)": 5,
+        "Level 5 (Expert)": 5
+      }
+    }
+  }
+}
