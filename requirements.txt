@@ -1,0 +1,27 @@
+# Core ML / training stack (install torch separately per your CUDA/CPU setup)
+transformers
+datasets
+accelerate
+peft
+trl
+deepspeed
+vllm
+huggingface_hub
+
+# Data / science
+numpy
+pandas
+scipy
+pyyaml
+tqdm
+scikit-learn
+
+# Plotting / analysis
+matplotlib
+seaborn
+statsmodels
+sentence-transformers
+
+# External APIs (optional; only needed for scripts that call them)
+openai
+

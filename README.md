@@ -35,33 +35,42 @@ Concretely, it focuses on **human risky choice** using the **Choices13k** datase
   - `analyze_result.py`: plots training progression and (optionally) complexity analysis from saved eval results.
   - `thought_extraction.py`: extracts “thought atoms” from model completions and saves `thought_atoms.jsonl`.
   - `cluster_analysis.py`, `cot_analysis.py`, `bias_analysis.py`, etc.: additional analysis scripts used for figures in `results/figures/`.
-- **Human evaluation UI**
-  - `human_evaluation/`: a small Node/Express app that serves `human_evaluation.html` and records human judgments; reads trials from `CoT_human_validation.jsonl`.
+- **Human evaluation (data + analysis)**
+  - `data/human_evaluation/`: exported participant response JSON files from the human study.
+  - `analyze_human_evaluation.py`: analysis + plotting for the human study (writes summaries/figures under `results/`).
 
 ### Environment setup
 
 This repo is research code: some scripts assume GPU training and/or an HPC-like environment. The most reproducible path is to use the **config-driven scripts** (`risky_choice_rl.py`, `inference.py`) and the **repo-provided CSVs** in `data/`.
 
-Create an environment (example):
+Recommended: **Conda** (easy Python management) or **pip + venv** (lightweight). Then install dependencies via `requirements.txt`.
+
+#### Option A: conda (recommended)
+
+```bash
+conda create -n rl_human_behavior python=3.10 -y
+conda activate rl_human_behavior
+
+# Install PyTorch separately (pick the CUDA/CPU build that matches your machine):
+# https://pytorch.org/get-started/locally/
+
+pip install -U pip
+pip install -r requirements.txt
+```
+
+#### Option B: pip + venv
 
 ```bash
 python -m venv .venv
 # Windows PowerShell
 .\.venv\Scripts\Activate.ps1
 
-# (Alternative) Windows cmd.exe
-# .\.venv\Scripts\activate.bat
+pip install -U pip
 
-# (Alternative) Git Bash / WSL bash
-# source .venv/Scripts/activate
-python -m pip install --upgrade pip
-```
+# Install PyTorch separately (pick the CUDA/CPU build that matches your machine):
+# https://pytorch.org/get-started/locally/
 
-Install dependencies (minimal set; adjust for your CUDA/PyTorch setup):
-
-```bash
-pip install torch transformers datasets peft trl accelerate deepspeed vllm
-pip install numpy pandas scipy pyyaml tqdm matplotlib seaborn scikit-learn sentence-transformers
+pip install -r requirements.txt
 ```
 
 ### Data
@@ -150,39 +159,15 @@ This writes:
 - `./results/eval_results/GRPO/thought_atoms.jsonl`
 - plus summary stats and some figures under `results/figures/`
 
-### Human evaluation experiment (web app)
+### Human evaluation (data + analysis)
 
-The folder `human_evaluation/` contains an experiment UI (`human_evaluation.html`) and a Node server (`server.js`) that:
+This repo no longer includes the web-app used to run the human evaluation. What remains is:
 
-- serves the experiment locally, and
-- saves participant data to **Dropbox** (OAuth refresh-token flow).
+- **Participant response data** under `data/human_evaluation/` (one JSON per participant/session).
+- **Analysis** in `analyze_human_evaluation.py`, which loads those JSONs and produces summary statistics and figures under `results/`.
 
-#### 1) Prepare trials (`CoT_human_validation.jsonl`)
-
-The server reads trials from:
-- `human_evaluation/CoT_human_validation.jsonl`
-
-There is also a script in the repo (`prepare_human_experiment_dataset.py`) that constructs paired CoTs (e.g., base vs GRPO) from evaluation results and writes a JSONL file. You may need to copy/move the output JSONL into `human_evaluation/CoT_human_validation.jsonl` (or adjust paths in the script) depending on your workflow.
-
-#### 2) Run the server
-
-```bash
-cd human_evaluation
-npm install
-```
-
-Set Dropbox environment variables (required by `human_evaluation/server.js`):
-- `DROPBOX_APP_KEY`
-- `DROPBOX_APP_SECRET`
-- `DROPBOX_REFRESH_TOKEN`
-
-Then start:
-
-```bash
-npm start
-```
-
-By default it listens on port `3000` (see `human_evaluation/server.js`).
+If you need to recreate the paired-CoT trial file used in the human study, `prepare_human_experiment_dataset.py` writes:
+- `./results/eval_results/CoT_human_validation.jsonl`
 
 ### Important notes / common gotchas
 
@@ -192,6 +177,29 @@ By default it listens on port `3000` (see `human_evaluation/server.js`).
 
 ### How to cite
 
-If you use this repo or the approach in academic work, please cite the paper via the OpenReview entry:
+If you use this repo or the approach in academic work, please cite the paper (accepted to **ICLR 2026**) via the OpenReview entry:
 
 - `https://openreview.net/forum?id=coJPBEZ9Te`
+
+BibTeX (ICLR 2026 / accepted):
+
+```bibtex
+@inproceedings{zhu2026using,
+  title     = {Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions},
+  author    = {Zhu, Jian-Qiao and Xie, Hanbo and Arumugam, Dilip and Wilson, Robert C. and Griffiths, Thomas L.},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  note      = {Accepted. Preprint available as arXiv:2505.11614}
+}
+```
+
+BibTeX (arXiv preprint):
+
+```bibtex
+@article{zhu2025using,
+  title   = {Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions},
+  author  = {Zhu, Jian-Qiao and Xie, Hanbo and Arumugam, Dilip and Wilson, Robert C. and Griffiths, Thomas L.},
+  journal = {arXiv preprint arXiv:2505.11614},
+  year    = {2025}
+}
+```

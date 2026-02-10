@@ -10,7 +10,7 @@ from scipy import stats
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
 
-def load_participant_data(data_dir: str = "human_evaluation/data") -> List[Tuple[str, Dict]]:
+def load_participant_data(data_dir: str = "data/human_evaluation") -> List[Tuple[str, Dict]]:
     """Load all participant data files from the data directory."""
     all_data = []
     for filename in os.listdir(data_dir):
