@@ -20,7 +20,8 @@ conda activate rl_reasoning  # Activate your environment
 # Change to the project directory
 cd /storage/coda1/p-rwilson337/0/hxie88/llm_rl_reasoning
 export HF_HOME=/storage/coda1/p-rwilson337/0/hxie88/hf_cache
-export HF_TOKEN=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
+# Optional: set HF_TOKEN in your environment before sbatch if using gated/private models
+# export HF_TOKEN="..."
 
 # Run ablation inference in a single process (vLLM handles tensor parallel internally)
 python ablation_inference.py --config configs/grpo_inference_config.yaml

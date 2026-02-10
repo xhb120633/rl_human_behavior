@@ -17,8 +17,8 @@ openai_logger = logging.getLogger("openai")
 openai_logger.setLevel(logging.CRITICAL)
 openai_logger.propagate = False
 
-# API key setup
-OPENAI_API_KEY = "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"  # Replace with your actual API key
+# API key setup (do NOT hardcode secrets in repo)
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
 
 def setup_logging():
     """Setup logging configuration."""
@@ -115,7 +115,7 @@ def get_openai_client() -> OpenAI:
     logger = setup_logging()
     
     if not OPENAI_API_KEY:
-        logger.error("OpenAI API key not set. Please set the OPENAI_API_KEY variable in the script.")
+        logger.error("OpenAI API key not set. Please set environment variable OPENAI_API_KEY.")
         raise SystemExit(1)
     
     try:

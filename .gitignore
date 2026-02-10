@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+# Common secret key/cert files
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Common credential file names
+credentials.json
+*credentials*.json
+client_secret*.json
+*service-account*.json
+

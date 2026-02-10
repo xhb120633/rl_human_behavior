@@ -26,7 +26,8 @@ export HF_HOME=/storage/coda1/p-rwilson337/0/hxie88/hf_cache
 export HF_HUB_ENABLE_HF_TRANSFER=1
 export TOKENIZERS_PARALLELISM=false
 export PYTHONPATH="${PROJECT_DIR}:${PYTHONPATH}"
-export HF_TOKEN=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
+# Optional: set HF_TOKEN in your environment before sbatch if using gated/private models
+# export HF_TOKEN="..."
 
 # -------- Parameters you may want to tweak --------
 # Model/tokenizer (can be a local path or HF id)

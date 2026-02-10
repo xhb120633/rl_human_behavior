@@ -24,8 +24,13 @@ cd /storage/coda1/p-rwilson337/0/hxie88/llm_rl_reasoning
 export HF_HOME=/storage/coda1/p-rwilson337/0/hxie88/hf_cache
 export MPLBACKEND=Agg
 
-# OpenAI API key for this run (provided)
-export OPENAI_API_KEY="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"
+# OpenAI API key for this run
+# Set this in your shell (or SLURM environment) before `sbatch`:
+#   export OPENAI_API_KEY="..."
+if [ -z "${OPENAI_API_KEY:-}" ]; then
+  echo "ERROR: OPENAI_API_KEY is not set. Please export it before submitting the job." >&2
+  exit 1
+fi
 
 # Results directory containing extracted thought atoms for complexity aversion
 RESULTS_DIR="./results/eval_results/complexity_aversion"
